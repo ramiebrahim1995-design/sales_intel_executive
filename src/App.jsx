@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom'
+import { Analytics } from '@vercel/analytics/react'
 import Sidebar from './components/Sidebar'
 import Dashboard from './pages/Dashboard'
 import LeadDatabase from './pages/LeadDatabase'
@@ -27,6 +28,7 @@ export default function App() {
           </Routes>
         </main>
       </div>
+      <Analytics />
     </Router>
   )
 }
