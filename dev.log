@@ -1,0 +1,21 @@
+
+> sales_intel_executive@1.0.0 dev
+> vite --host
+
+
+  VITE v7.3.1  ready in 175 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://169.254.0.21:5173/
+1:55:17 PM [vite] (client) Pre-transform error: [postcss] Missing "./base" specifier in "tailwindcss" package
+  Plugin: vite:css
+  File: /home/ubuntu/sales_intel_executive/src/styles/globals.css:undefined:NaN
+1:56:16 PM [vite] (client) hmr update /src/components/IndustriesChart.jsx
+1:56:16 PM [vite] (client) hmr update /src/components/LeadModal.jsx
+1:56:16 PM [vite] (client) hmr update /src/components/MetricCard.jsx
+1:56:16 PM [vite] (client) hmr update /src/components/Sidebar.jsx
+1:56:16 PM [vite] (client) hmr update /src/pages/Dashboard.jsx
+1:56:16 PM [vite] (client) hmr update /src/pages/EmailSequences.jsx
+1:56:16 PM [vite] (client) hmr update /src/pages/LeadDatabase.jsx
+1:56:16 PM [vite] (client) hmr update /src/pages/Settings.jsx
+1:56:16 PM [vite] (client) hmr update /src/pages/TrainingDirectory.jsx
